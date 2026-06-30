@@ -1,6 +1,6 @@
 # 🔍 Java 源码离线审计工具 (Java Source Audit Tool)
 
-[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/DigerYoung/java-audit-tool/releases/tag/v1.0)
+[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/fewftybet/java-audit-tool/releases/tag/v1.0)
 [![Python](https://img.shields.io/badge/python-3.8+-green)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-lightgrey)]()
